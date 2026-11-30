@@ -141,11 +141,11 @@ final class Menu_Icons {
 			}
 		);
 
+		// No screen of its own, so no Help button: support is offered from the deactivation feedback.
 		add_filter(
 			str_replace( '-', '_', strtolower( basename( dirname( __FILE__ ) ) ) ) . '_support_hub_metadata',
 			function() {
 				return array(
-					'pages'  => array( 'nav-menus' ),
 					'is_pro' => false,
 					'links'  => array(
 						array(

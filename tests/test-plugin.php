@@ -29,7 +29,7 @@ class Test_MenuIcons extends WP_Ajax_UnitTestCase {
 		$hook = str_replace( '-', '_', strtolower( basename( dirname( __DIR__ ) ) ) ) . '_support_hub_metadata';
 		$meta = apply_filters( $hook, array() );
 
-		$this->assertSame( array( 'nav-menus' ), $meta['pages'] );
+		$this->assertArrayNotHasKey( 'pages', $meta, 'No Help button on core screens such as Appearance > Menus.' );
 		$this->assertFalse( $meta['is_pro'] );
 		$this->assertSame( 'https://wordpress.org/support/plugin/menu-icons/', $meta['links'][0]['url'] );
 	}
