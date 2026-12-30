@@ -228,6 +228,13 @@ Please follow the reporting protocols outlined on our [Security Page](https://th
 
 == Changelog ==
 
+##### [Version 0.13.29](https://github.com/codeinwp/wp-menu-icons/compare/v0.13.28...v0.13.29) (2026-12-30)
+
+- Updated dependencies
+
+
+
+
 ##### [Version 0.13.28](https://github.com/codeinwp/wp-menu-icons/compare/v0.13.27...v0.13.28) (2026-11-30)
 
 - Fixed each menu using its own Hide Label setting.
